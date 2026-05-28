@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "crons": [
+    {
+      "path": "/api/cron/track",
+      "schedule": "0 13 * * *"
+    }
+  ],
+  "functions": {
+    "api/cron/track.ts": {
+      "maxDuration": 300
+    }
+  }
+}
